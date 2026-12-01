@@ -1,0 +1,17 @@
+[workspace]
+authors = ["Maya Frank <mayafrank110@gmail.com>"]
+channels = ["conda-forge"]
+name = "d400_ps4"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.12.*"
+ipykernel = ">=7.4.0,<8"
+numpy = ">=2.5.5,<3"
+pandas = ">=3.1.2,<4"
+matplotlib = ">=3.11.2,<4"
+scikit-learn = ">=1.9.1,<2"
+pytorch = ">=2.15.0,<3"
